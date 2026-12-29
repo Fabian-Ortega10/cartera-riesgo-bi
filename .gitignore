@@ -1,0 +1,20 @@
+# Entorno virtual y variables sensibles
+venv/
+.venv/
+.env
+
+# Archivos temporales y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datos crudos pesados (mantener solo .gitkeep y muestras en data/sample/)
+data/raw/*
+!data/raw/.gitkeep
+
+# Logs y archivos temporales del sistema / editores
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
